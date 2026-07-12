@@ -1,0 +1,82 @@
+<!-- wp:group {"className":"rynar-shop-sidebar","layout":{"type":"constrained"}} -->
+<div class="wp-block-group rynar-shop-sidebar">
+	<!-- wp:group {"className":"rynar-filter-box","layout":{"type":"constrained"}} -->
+	<div class="wp-block-group rynar-filter-box">
+		<!-- wp:heading {"level":3,"className":"rynar-filter-title"} -->
+		<h3 class="wp-block-heading rynar-filter-title">Shop By Categories</h3>
+		<!-- /wp:heading -->
+
+		<!-- wp:woocommerce/product-categories {"hasCount":true,"isHierarchical":true} /-->
+	</div>
+	<!-- /wp:group -->
+
+	<!-- wp:group {"className":"rynar-filter-box","layout":{"type":"constrained"}} -->
+	<div class="wp-block-group rynar-filter-box">
+		<!-- wp:heading {"level":3,"className":"rynar-filter-title"} -->
+		<h3 class="wp-block-heading rynar-filter-title">Highlight</h3>
+		<!-- /wp:heading -->
+
+		<!-- wp:list {"className":"rynar-highlight-list"} -->
+		<ul class="wp-block-list rynar-highlight-list">
+			<!-- wp:list-item --><li><a href="/shop/">All Products</a></li><!-- /wp:list-item -->
+			<!-- wp:list-item --><li><a href="/shop/?orderby=popularity">Best Sellers</a></li><!-- /wp:list-item -->
+			<!-- wp:list-item --><li><a href="/shop/?orderby=date">New Arrivals</a></li><!-- /wp:list-item -->
+			<!-- wp:list-item --><li><a href="/shop/?orderby=rating">Top Rated</a></li><!-- /wp:list-item -->
+		</ul>
+		<!-- /wp:list -->
+	</div>
+	<!-- /wp:group -->
+
+	<!-- wp:group {"className":"rynar-filter-box","layout":{"type":"constrained"}} -->
+	<div class="wp-block-group rynar-filter-box">
+		<!-- wp:heading {"level":3,"className":"rynar-filter-title"} -->
+		<h3 class="wp-block-heading rynar-filter-title">Price Filter</h3>
+		<!-- /wp:heading -->
+
+		<!-- wp:woocommerce/filter-wrapper {"filterType":"price-filter","heading":""} -->
+		<div class="wp-block-woocommerce-filter-wrapper">
+			<!-- wp:woocommerce/price-filter {"heading":"","showInputFields":true,"showFilterButton":true} -->
+			<div class="wp-block-woocommerce-price-filter is-loading" data-showinputfields="true" data-showfilterbutton="true" data-heading="" data-heading-level="3"><span aria-hidden="true" class="wc-block-product-categories__placeholder"></span></div>
+			<!-- /wp:woocommerce/price-filter -->
+		</div>
+		<!-- /wp:woocommerce/filter-wrapper -->
+	</div>
+	<!-- /wp:group -->
+
+	<!-- wp:group {"className":"rynar-filter-box","layout":{"type":"constrained"}} -->
+	<div class="wp-block-group rynar-filter-box">
+		<!-- wp:heading {"level":3,"className":"rynar-filter-title"} -->
+		<h3 class="wp-block-heading rynar-filter-title">Active Filters</h3>
+		<!-- /wp:heading -->
+
+		<!-- wp:woocommerce/filter-wrapper {"filterType":"active-filters","heading":""} -->
+		<div class="wp-block-woocommerce-filter-wrapper">
+			<!-- wp:woocommerce/active-filters {"heading":"","displayStyle":"list"} -->
+			<div class="wp-block-woocommerce-active-filters is-loading" data-display-style="list" data-heading="" data-heading-level="3"><span aria-hidden="true" class="wc-block-active-filters__placeholder"></span></div>
+			<!-- /wp:woocommerce/active-filters -->
+		</div>
+		<!-- /wp:woocommerce/filter-wrapper -->
+	</div>
+	<!-- /wp:group -->
+
+	<!-- wp:group {"className":"rynar-filter-box rynar-filter-help","backgroundColor":"surface","style":{"spacing":{"padding":{"top":"1.5rem","bottom":"1.5rem","left":"1.25rem","right":"1.25rem"}}},"layout":{"type":"constrained"}} -->
+	<div class="wp-block-group rynar-filter-box rynar-filter-help has-surface-background-color has-background" style="padding-top:1.5rem;padding-bottom:1.5rem;padding-left:1.25rem;padding-right:1.25rem">
+		<!-- wp:heading {"level":3,"className":"rynar-filter-title"} -->
+		<h3 class="wp-block-heading rynar-filter-title">Can't Find It?</h3>
+		<!-- /wp:heading -->
+
+		<!-- wp:paragraph {"fontSize":"small"} -->
+		<p class="has-small-font-size">We stock far more than what's listed. Ask us directly — we'll confirm availability and price.</p>
+		<!-- /wp:paragraph -->
+
+		<!-- wp:buttons -->
+		<div class="wp-block-buttons">
+			<!-- wp:button {"className":"rynar-btn-whatsapp","fontSize":"small"} -->
+			<div class="wp-block-button rynar-btn-whatsapp has-custom-font-size has-small-font-size"><a class="wp-block-button__link wp-element-button" href="https://wa.me/254794256660"><span class="rynar-i rynar-i-whatsapp"></span> Ask On WhatsApp</a></div>
+			<!-- /wp:button -->
+		</div>
+		<!-- /wp:buttons -->
+	</div>
+	<!-- /wp:group -->
+</div>
+<!-- /wp:group -->

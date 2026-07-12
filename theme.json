@@ -1,0 +1,143 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "layout": {
+      "contentSize": "1240px",
+      "wideSize": "1400px"
+    },
+    "color": {
+      "defaultPalette": false,
+      "defaultGradients": false,
+      "palette": [
+        { "slug": "base", "color": "#ffffff", "name": "White" },
+        { "slug": "contrast", "color": "#101014", "name": "Ink" },
+        { "slug": "primary", "color": "#02a4b9", "name": "Rynar Blue" },
+        { "slug": "primary-dark", "color": "#017e8e", "name": "Rynar Blue Dark" },
+        { "slug": "surface", "color": "#f4f5f7", "name": "Surface Grey" },
+        { "slug": "card", "color": "#f1f1f2", "name": "Card Grey" },
+        { "slug": "border", "color": "#e5e7eb", "name": "Border Grey" },
+        { "slug": "muted", "color": "#6b7280", "name": "Muted Text" },
+        { "slug": "whatsapp", "color": "#25d366", "name": "WhatsApp Green" },
+        { "slug": "sale", "color": "#e5484d", "name": "Sale Red" }
+      ]
+    },
+    "typography": {
+      "defaultFontSizes": false,
+      "fluid": true,
+      "fontFamilies": [
+        {
+          "slug": "body",
+          "name": "Jost (Body)",
+          "fontFamily": "\"Jost\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "fontFace": [
+            { "fontFamily": "Jost", "fontStyle": "normal", "fontWeight": "400", "src": [ "file:./assets/fonts/jost-400.woff2" ] },
+            { "fontFamily": "Jost", "fontStyle": "italic", "fontWeight": "400", "src": [ "file:./assets/fonts/jost-400-italic.woff2" ] },
+            { "fontFamily": "Jost", "fontStyle": "normal", "fontWeight": "500", "src": [ "file:./assets/fonts/jost-500.woff2" ] },
+            { "fontFamily": "Jost", "fontStyle": "normal", "fontWeight": "600", "src": [ "file:./assets/fonts/jost-600.woff2" ] },
+            { "fontFamily": "Jost", "fontStyle": "normal", "fontWeight": "700", "src": [ "file:./assets/fonts/jost-700.woff2" ] }
+          ]
+        },
+        {
+          "slug": "heading",
+          "name": "Oswald (Headings)",
+          "fontFamily": "\"Oswald\", \"Arial Narrow\", sans-serif",
+          "fontFace": [
+            { "fontFamily": "Oswald", "fontStyle": "normal", "fontWeight": "400", "src": [ "file:./assets/fonts/oswald-400.woff2" ] },
+            { "fontFamily": "Oswald", "fontStyle": "normal", "fontWeight": "500", "src": [ "file:./assets/fonts/oswald-500.woff2" ] },
+            { "fontFamily": "Oswald", "fontStyle": "normal", "fontWeight": "600", "src": [ "file:./assets/fonts/oswald-600.woff2" ] },
+            { "fontFamily": "Oswald", "fontStyle": "normal", "fontWeight": "700", "src": [ "file:./assets/fonts/oswald-700.woff2" ] }
+          ]
+        }
+      ],
+      "fontSizes": [
+        { "slug": "small", "size": "0.875rem", "name": "Small" },
+        { "slug": "medium", "size": "1rem", "name": "Medium" },
+        { "slug": "large", "size": "1.375rem", "name": "Large" },
+        { "slug": "x-large", "size": "1.75rem", "name": "Extra Large", "fluid": { "min": "1.5rem", "max": "1.75rem" } },
+        { "slug": "xx-large", "size": "2.375rem", "name": "Section Heading", "fluid": { "min": "1.75rem", "max": "2.375rem" } },
+        { "slug": "hero", "size": "3.5rem", "name": "Hero", "fluid": { "min": "2.25rem", "max": "3.5rem" } }
+      ]
+    },
+    "spacing": {
+      "defaultSpacingSizes": false,
+      "spacingSizes": [
+        { "slug": "20", "size": "0.5rem", "name": "XS" },
+        { "slug": "30", "size": "1rem", "name": "S" },
+        { "slug": "40", "size": "1.5rem", "name": "M" },
+        { "slug": "50", "size": "2.5rem", "name": "L" },
+        { "slug": "60", "size": "4rem", "name": "XL" },
+        { "slug": "70", "size": "6rem", "name": "XXL" }
+      ],
+      "units": [ "px", "em", "rem", "vh", "vw", "%" ]
+    },
+    "blocks": {
+      "core/button": {
+        "border": { "radius": true }
+      }
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var(--wp--preset--color--base)",
+      "text": "var(--wp--preset--color--contrast)"
+    },
+    "typography": {
+      "fontFamily": "var(--wp--preset--font-family--body)",
+      "fontSize": "1rem",
+      "lineHeight": "1.65"
+    },
+    "spacing": {
+      "blockGap": "1.5rem"
+    },
+    "elements": {
+      "heading": {
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--heading)",
+          "fontWeight": "600",
+          "lineHeight": "1.15",
+          "textTransform": "uppercase",
+          "letterSpacing": "0.01em"
+        },
+        "color": { "text": "var(--wp--preset--color--contrast)" }
+      },
+      "h1": { "typography": { "fontSize": "var(--wp--preset--font-size--hero)" } },
+      "h2": { "typography": { "fontSize": "var(--wp--preset--font-size--xx-large)" } },
+      "h3": { "typography": { "fontSize": "var(--wp--preset--font-size--x-large)" } },
+      "h4": { "typography": { "fontSize": "var(--wp--preset--font-size--large)" } },
+      "link": {
+        "color": { "text": "var(--wp--preset--color--contrast)" },
+        ":hover": { "color": { "text": "var(--wp--preset--color--primary)" } },
+        "typography": { "textDecoration": "none" }
+      },
+      "button": {
+        "color": {
+          "background": "var(--wp--preset--color--primary)",
+          "text": "var(--wp--preset--color--base)"
+        },
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--heading)",
+          "fontSize": "0.9rem",
+          "fontWeight": "500",
+          "textTransform": "uppercase",
+          "letterSpacing": "0.08em"
+        },
+        "border": { "radius": "3px" },
+        "spacing": { "padding": { "top": "0.8rem", "bottom": "0.8rem", "left": "1.75rem", "right": "1.75rem" } },
+        ":hover": {
+          "color": {
+            "background": "var(--wp--preset--color--primary-dark)",
+            "text": "var(--wp--preset--color--base)"
+          }
+        }
+      }
+    }
+  },
+  "templateParts": [
+    { "name": "header", "title": "Header", "area": "header" },
+    { "name": "footer", "title": "Footer", "area": "footer" },
+    { "name": "shop-sidebar", "title": "Shop Filter Sidebar", "area": "uncategorized" }
+  ],
+  "customTemplates": []
+}
