@@ -12,9 +12,9 @@
 	<div class="wp-block-columns">
 		<!-- wp:column -->
 		<div class="wp-block-column">
-			<!-- wp:cover {"url":"<?php echo esc_url( get_theme_file_uri( 'assets/img/promo-1.jpg' ) ); ?>","dimRatio":40,"overlayColor":"base","minHeight":260,"className":"rynar-tile","contentPosition":"center left","style":{"spacing":{"padding":{"left":"2rem"}}}} -->
+			<!-- wp:cover {"url":"<?php echo esc_url( get_theme_file_uri( 'assets/img/promo-1.jpg' ) ); ?>","dimRatio":10,"overlayColor":"base","minHeight":260,"className":"rynar-tile","contentPosition":"center left","style":{"spacing":{"padding":{"left":"2rem"}}}} -->
 			<div class="wp-block-cover has-custom-content-position is-position-center-left rynar-tile" style="padding-left:2rem;min-height:260px">
-				<span aria-hidden="true" class="wp-block-cover__background has-base-background-color has-background-dim-40 has-background-dim"></span>
+				<span aria-hidden="true" class="wp-block-cover__background has-base-background-color has-background-dim-10 has-background-dim"></span>
 				<img class="wp-block-cover__image-background" alt="" src="<?php echo esc_url( get_theme_file_uri( 'assets/img/promo-1.jpg' ) ); ?>" data-object-fit="cover"/>
 				<div class="wp-block-cover__inner-container">
 					<!-- wp:paragraph {"className":"rynar-kicker"} -->
@@ -40,9 +40,9 @@
 
 		<!-- wp:column -->
 		<div class="wp-block-column">
-			<!-- wp:cover {"url":"<?php echo esc_url( get_theme_file_uri( 'assets/img/promo-2.jpg' ) ); ?>","dimRatio":40,"overlayColor":"base","minHeight":260,"className":"rynar-tile","contentPosition":"center left","style":{"spacing":{"padding":{"left":"2rem"}}}} -->
+			<!-- wp:cover {"url":"<?php echo esc_url( get_theme_file_uri( 'assets/img/promo-2.jpg' ) ); ?>","dimRatio":10,"overlayColor":"base","minHeight":260,"className":"rynar-tile","contentPosition":"center left","style":{"spacing":{"padding":{"left":"2rem"}}}} -->
 			<div class="wp-block-cover has-custom-content-position is-position-center-left rynar-tile" style="padding-left:2rem;min-height:260px">
-				<span aria-hidden="true" class="wp-block-cover__background has-base-background-color has-background-dim-40 has-background-dim"></span>
+				<span aria-hidden="true" class="wp-block-cover__background has-base-background-color has-background-dim-10 has-background-dim"></span>
 				<img class="wp-block-cover__image-background" alt="" src="<?php echo esc_url( get_theme_file_uri( 'assets/img/promo-2.jpg' ) ); ?>" data-object-fit="cover"/>
 				<div class="wp-block-cover__inner-container">
 					<!-- wp:paragraph {"className":"rynar-kicker"} -->

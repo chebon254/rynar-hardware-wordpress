@@ -74,6 +74,11 @@ img {
 	color: var(--rynar-blue);
 }
 
+.rynar-header .wp-block-site-logo img {
+	max-height: 70px;
+	width: auto;
+}
+
 .rynar-header .wp-block-navigation a {
 	font-family: "Oswald", sans-serif;
 	font-size: 0.85rem;
@@ -88,6 +93,17 @@ img {
 
 .rynar-header .wc-block-mini-cart__button {
 	color: var(--rynar-ink);
+}
+
+/* Header search: roomy input, readable placeholder */
+.rynar-header .wp-block-search__input {
+	padding: 0.55rem 0.9rem;
+	font-size: 0.92rem;
+}
+
+.rynar-header .wp-block-search__input::placeholder {
+	color: var(--rynar-muted);
+	opacity: 1;
 }
 
 /* Buttons — outline / whatsapp variants */
@@ -122,6 +138,28 @@ img {
 	padding: 0.3rem 0.75rem;
 }
 
+/* Tile headings: white chip behind the text so titles stay readable
+   over any photo (mirrors the teal .rynar-chip above them) */
+.rynar-tile h3 {
+	display: inline-block;
+	background: #fff;
+	color: var(--rynar-ink);
+	padding: 0.45rem 1.15rem;
+	box-shadow: 0 2px 12px rgba(16, 16, 20, 0.08);
+}
+
+.rynar-tile h3 a {
+	color: var(--rynar-ink);
+}
+
+.rynar-tile h3 a:hover {
+	color: var(--rynar-blue);
+}
+
+.rynar-tile.is-position-top-center .wp-block-cover__inner-container {
+	text-align: center;
+}
+
 /* Promo tiles: subtle zoom on hover */
 .rynar-tile {
 	overflow: hidden;
@@ -135,10 +173,23 @@ img {
 	transform: scale(1.05);
 }
 
-/* USP strip */
+/* USP strip — icon always sits left of its text block, never wraps */
 .rynar-usp {
 	border-top: 1px solid var(--rynar-border);
 	border-bottom: 1px solid var(--rynar-border);
+}
+
+.rynar-usp .wp-block-column {
+	display: flex !important;
+	flex-wrap: nowrap !important;
+	align-items: flex-start;
+	justify-content: flex-start;
+	gap: 0.9rem;
+}
+
+.rynar-usp .wp-block-column > p {
+	flex: 0 0 auto;
+	margin: 0;
 }
 
 .rynar-usp h4 {
@@ -369,20 +420,80 @@ p.rynar-icon,
 	padding-left: 0.9rem;
 }
 
-/* Price filter block */
-.rynar-filter-box .wc-block-price-filter__range-input-progress {
-	--range-color: var(--rynar-blue);
+/* Classic price filter widget (server-rendered) */
+.woocommerce .rynar-filter-box .price_slider_wrapper .ui-slider,
+.rynar-filter-box .price_slider_wrapper .ui-slider {
+	background: var(--rynar-border) !important;
+	border: none;
+	border-radius: 999px;
+	height: 5px;
+	margin: 1.2rem 0.5rem 1.4rem;
 }
 
-.rynar-filter-box .wc-block-price-filter__button,
-.rynar-filter-box .wc-block-components-filter-submit-button {
+.woocommerce .rynar-filter-box .price_slider_wrapper .ui-slider .ui-slider-range,
+.rynar-filter-box .price_slider_wrapper .ui-slider .ui-slider-range {
+	background: var(--rynar-blue) !important;
+	border-radius: 999px;
+}
+
+.woocommerce .rynar-filter-box .price_slider_wrapper .ui-slider .ui-slider-handle,
+.rynar-filter-box .price_slider_wrapper .ui-slider .ui-slider-handle {
+	width: 14px;
+	height: 14px;
+	background: #fff !important;
+	border: 3px solid var(--rynar-blue);
+	border-radius: 999px;
+	top: -5px;
+	margin-left: -7px;
+	cursor: pointer;
+}
+
+.rynar-filter-box .price_slider_amount {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 0.6rem;
+	font-size: 0.82rem;
+	color: var(--rynar-muted);
+}
+
+.woocommerce .rynar-filter-box .price_slider_amount .button,
+.rynar-filter-box .price_slider_amount .button {
+	flex: 0 0 auto;
+	float: none;
+	white-space: nowrap;
 	background: var(--rynar-blue);
 	color: #fff;
+	border: none;
 	border-radius: var(--rynar-radius);
 	font-family: "Oswald", sans-serif;
-	font-size: 0.78rem;
+	font-size: 0.72rem;
 	letter-spacing: 0.08em;
 	text-transform: uppercase;
+	padding: 0.5rem 1.1rem;
+}
+
+.woocommerce .rynar-filter-box .price_slider_amount .button:hover,
+.rynar-filter-box .price_slider_amount .button:hover {
+	background: var(--rynar-blue-dark);
+}
+
+.rynar-filter-box .price_slider_amount .price_label {
+	flex: 1 1 auto;
+	text-align: right;
+	white-space: nowrap;
+}
+
+/* Active filters chips */
+.rynar-filter-box .widget_layered_nav_filters ul li a {
+	color: var(--rynar-ink);
+	font-size: 0.85rem;
+}
+
+.rynar-filter-box .widget_layered_nav_filters ul li a::before {
+	color: var(--rynar-sale);
+	margin-right: 0.35rem;
 }
 
 .rynar-filter-help .rynar-filter-title {

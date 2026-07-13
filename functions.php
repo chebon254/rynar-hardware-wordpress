@@ -74,6 +74,25 @@ add_action( 'init', function () {
 	}
 }, 20 );
 
+/* Server-rendered filter widgets for the shop sidebar (the JS-hydrated
+   filter blocks fail to initialise on some archive pages) */
+function rynar_filter_widget_box( string $widget, string $title ): string {
+	if ( ! class_exists( $widget ) ) {
+		return '';
+	}
+	ob_start();
+	the_widget( $widget, [ 'title' => '' ] );
+	$html = trim( ob_get_clean() );
+	// Widgets self-hide when not applicable (single price, no active filters)
+	if ( '' === $html ) {
+		return '';
+	}
+	return '<div class="rynar-filter-box"><h3 class="rynar-filter-title">' . esc_html( $title ) . '</h3>' . $html . '</div>';
+}
+
+add_shortcode( 'rynar_price_filter', fn () => rynar_filter_widget_box( 'WC_Widget_Price_Filter', __( 'Price Filter', 'rynar-hardware' ) ) );
+add_shortcode( 'rynar_active_filters', fn () => rynar_filter_widget_box( 'WC_Widget_Layered_Nav_Filters', __( 'Active Filters', 'rynar-hardware' ) ) );
+
 /* "Add to Quote" wording on catalogue + product buttons */
 add_filter( 'woocommerce_product_add_to_cart_text', 'rynar_quote_button_text' );
 add_filter( 'woocommerce_product_single_add_to_cart_text', 'rynar_quote_button_text' );
