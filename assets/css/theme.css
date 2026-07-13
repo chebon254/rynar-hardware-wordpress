@@ -406,8 +406,18 @@ p.rynar-icon,
 .rynar-filter-box .wc-block-product-categories-list--has-images li,
 .rynar-filter-box .wc-block-product-categories-list li {
 	display: flex;
+	flex-wrap: wrap;
 	justify-content: space-between;
 	align-items: center;
+}
+
+.rynar-filter-box .wc-block-product-categories-list li > a {
+	flex: 1 1 auto;
+	min-width: 0;
+}
+
+.rynar-filter-box .wc-block-product-categories-list li > .wc-block-product-categories-list {
+	flex-basis: 100%;
 }
 
 .rynar-filter-box .wc-block-product-categories__list-item-count {

@@ -3,6 +3,7 @@
   "version": 3,
   "settings": {
     "appearanceTools": true,
+    "useRootPaddingAwareAlignments": true,
     "layout": {
       "contentSize": "1240px",
       "wideSize": "1400px"
@@ -89,7 +90,13 @@
       "lineHeight": "1.65"
     },
     "spacing": {
-      "blockGap": "1.5rem"
+      "blockGap": "1.5rem",
+      "padding": {
+        "top": "0",
+        "right": "1.25rem",
+        "bottom": "0",
+        "left": "1.25rem"
+      }
     },
     "elements": {
       "heading": {
